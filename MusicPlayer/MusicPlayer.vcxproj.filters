@@ -1,0 +1,227 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Core">
+      <UniqueIdentifier>{10000000-0000-0000-0000-000000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Audio">
+      <UniqueIdentifier>{20000000-0000-0000-0000-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Database">
+      <UniqueIdentifier>{30000000-0000-0000-0000-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Network">
+      <UniqueIdentifier>{40000000-0000-0000-0000-000000000004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{50000000-0000-0000-0000-000000000005}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utils">
+      <UniqueIdentifier>{60000000-0000-0000-0000-000000000006}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Root Headers">
+      <UniqueIdentifier>{70000000-0000-0000-0000-000000000007}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="UI Components">
+      <UniqueIdentifier>{74764a75-20c5-4e30-aa43-73116be1f4c9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>Root Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>Root Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Root Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="atomicops.h">
+      <Filter>Root Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="miniaudio.h">
+      <Filter>Root Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="readerwriterqueue.h">
+      <Filter>Root Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\AppConstants.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\ConfigManager.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\LocalizationManager.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\MusicPlayer.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Audio\AudioEngine.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Audio\AudioRingBuffer.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Audio\AudioTypes.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Audio\FFmpegDecoder.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Audio\WaveformGenerator.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Database\LibraryDatabase.h">
+      <Filter>Database</Filter>
+    </ClInclude>
+    <ClInclude Include="Network\CloudDownloader.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\DesktopLyrics.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\UIRenderer.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\AlbumArtLoader.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\CommonUtils.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\LyricsParser.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\MetadataReader.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui\UIContext.h">
+      <Filter>UI Components</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui\HeaderBar.h">
+      <Filter>UI Components</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui\PlayerCard.h">
+      <Filter>UI Components</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui\SpectrumCard.h">
+      <Filter>UI Components</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui\LyricsCard.h">
+      <Filter>UI Components</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui\LibraryView.h">
+      <Filter>UI Components</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui\MiniPlayerView.h">
+      <Filter>UI Components</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui\FullscreenView.h">
+      <Filter>UI Components</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui\DspStudioWindow.h">
+      <Filter>UI Components</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui\CloudDownloaderModal.h">
+      <Filter>UI Components</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui\ModalsManager.h">
+      <Filter>UI Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Network\WebController.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Core\ConfigManager.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\LocalizationManager.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\MusicPlayer.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Audio\AudioEngine.cpp">
+      <Filter>Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="Audio\FFmpegDecoder.cpp">
+      <Filter>Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="Audio\WaveformGenerator.cpp">
+      <Filter>Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="Database\LibraryDatabase.cpp">
+      <Filter>Database</Filter>
+    </ClCompile>
+    <ClCompile Include="Network\CloudDownloader.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\UIRenderer.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\AlbumArtLoader.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\LyricsParser.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\MetadataReader.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ui\HeaderBar.cpp">
+      <Filter>UI Components</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ui\PlayerCard.cpp">
+      <Filter>UI Components</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ui\SpectrumCard.cpp">
+      <Filter>UI Components</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ui\LyricsCard.cpp">
+      <Filter>UI Components</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ui\LibraryView.cpp">
+      <Filter>UI Components</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ui\MiniPlayerView.cpp">
+      <Filter>UI Components</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ui\FullscreenView.cpp">
+      <Filter>UI Components</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ui\DspStudioWindow.cpp">
+      <Filter>UI Components</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ui\CloudDownloaderModal.cpp">
+      <Filter>UI Components</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ui\ModalsManager.cpp">
+      <Filter>UI Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Network\WebController.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="MusicPlayer.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="MusicPlayer.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+</Project>

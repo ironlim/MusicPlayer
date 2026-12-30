@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MusicPlayer/MusicPlayer.vcxproj" Id="6d3e5b8f-1d3f-4327-867c-406dfc19e505" />
+</Solution>
