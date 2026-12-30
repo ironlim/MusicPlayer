@@ -1,0 +1,44 @@
+[
+    {
+        "artist": "988 Radio",
+        "category": "Malaysia [MY]",
+        "name": "988 FM - Chinese Hits & News [MY]",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/988_FMAAC.aac"
+    },
+    {
+        "artist": "RTM Malaysia",
+        "category": "Malaysia [MY]",
+        "name": "RTM Ai FM - National Chinese Radio [MY]",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AI_FMAAC.aac"
+    },
+    {
+        "artist": "Mediacorp",
+        "category": "Singapore [SG]",
+        "name": "YES 933 - Top Mandarin Pop Hits [SG]",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/YES933AAC.aac"
+    },
+    {
+        "artist": "SomaFM",
+        "category": "Lofi & Chill",
+        "name": "SomaFM Groove Salad - Ambient Chillhop [US]",
+        "url": "http://ice1.somafm.com/groovesalad-128-mp3"
+    },
+    {
+        "artist": "Plaza Radio",
+        "category": "Lofi & Chill",
+        "name": "Nightwave Plaza - 24/7 Vaporwave Synth [US]",
+        "url": "https://radio.plaza.one/mp3"
+    },
+    {
+        "artist": "Global Media",
+        "category": "Classical & Jazz",
+        "name": "Classic FM - UK Symphony & Classical [UK]",
+        "url": "http://media-ice.musicradio.com/ClassicFMMP3"
+    },
+    {
+        "artist": "Global Media",
+        "category": "Pop & Rock",
+        "name": "Capital FM - UK's No.1 Hit Music Station [UK]",
+        "url": "http://media-ice.musicradio.com/CapitalMP3"
+    }
+]
