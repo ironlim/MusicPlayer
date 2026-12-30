@@ -4,32 +4,50 @@ this project was built together by me with Gemini Hydrogen helping out on the de
 how it work:
 windows music player written in c++20 with directx 11 and imgui ui.
 it use ffmpeg to decode audio files and miniaudio for playback.
-got local library database (sqlite3), album art loader, metadata reader (taglib), lrc lyrics and desktop lyrics, spectrum and waveform view, mini player, dsp window, cloud downloader, and an optional web remote controller (cpp-httplib).
+got local library database (sqlite3), album art loader, metadata reader (taglib), lrc lyrics and desktop lyrics, spectrum and waveform view, mini player, dsp window, ai vocal separation (onnx runtime + directml), cloud downloader (yt-dlp + ffmpeg), and an optional web remote controller (cpp-httplib).
 also support windows media keys / taskbar buttons and system tray.
 
-third-party libraries used:
+third-party libraries & external tools used:
 these are NOT written by me, full credit goes to their authors:
 - miniaudio (miniaudio.h) - audio playback
 - cpp-httplib (httplib.h) - web remote controller server
 - readerwriterqueue & atomicops.h (cameron314) - lock-free queue
 - Dear ImGui (Win32 + DirectX 11 backend) - UI
-- FFmpeg (libavcodec, libavformat, libavutil) - audio decoding
+- FFmpeg (libavcodec, libavformat, libavutil) - audio decoding & CLI tool (ffmpeg.exe)
 - SQLite3 - local music library database
 - TagLib - audio tags & album art metadata
 - nlohmann/json - JSON config / locales / web API
 - Microsoft.AI.DirectML (1.15.4, NuGet)
 - Microsoft.ML.OnnxRuntime.DirectML (1.24.4, NuGet)
 - Font Awesome (fa-solid-900.ttf) - UI icons
+- yt-dlp (yt-dlp.exe) - cloud downloader
+- Kim_Vocal_2.onnx - AI vocal separation model
+- deno / node (optional) - JS runtime for yt-dlp
 
-runtime files / assets location:
-put the `assets` folder from this repo into:
-%APPDATA%\IRONMUSICPLAYER\assets
+runtime folder layout (%APPDATA%\IRONMUSICPLAYER):
+put everything under `%APPDATA%\IRONMUSICPLAYER\`:
 
-inside it:
-- fonts/     (fa-solid-900.ttf, lyrics.ttf)
-- locales/   (en_US.json, ja_JP.json, ms_MY.json, zh_CN.json)
-- presets/   (radios.json)
-- webroot/   (app.js, index.html, style.css for web remote)
+```text
+%APPDATA%\IRONMUSICPLAYER\
+├── assets\                       (copy from this repo's assets/ folder)
+│   ├── fonts\
+│   │   ├── fa-solid-900.ttf      (required icon font)
+│   │   └── lyrics.ttf            (required lyrics font)
+│   ├── locales\                  (en_US.json, ja_JP.json, ms_MY.json, zh_CN.json)
+│   ├── presets\
+│   │   └── radios.json
+│   └── webroot\                  (app.js, index.html, style.css for web remote)
+├── tools\                        (NOT included in repo, download urself)
+│   ├── yt-dlp.exe                (required for cloud downloader)
+│   ├── ffmpeg.exe                (required for cloud downloader & audio tools)
+│   ├── Kim_Vocal_2.onnx          (required for AI vocal separation)
+│   └── deno.exe                  (optional: JS runtime for yt-dlp; otherwise uses deno/node in PATH)
+├── config.ini                    (auto-created)
+├── library.db                    (auto-created sqlite database)
+└── cookies.txt                   (optional: cookies file for yt-dlp auth)
+```
+
+note: on startup the app checks for the font/locale files in `assets\` and `yt-dlp.exe`, `ffmpeg.exe`, `Kim_Vocal_2.onnx` in `tools\`. if `yt-dlp.exe` or `ffmpeg.exe` is missing, the cloud downloader button will be disabled.
 
 what u need to build:
 - Windows 10/11
