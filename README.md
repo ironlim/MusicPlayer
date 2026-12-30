@@ -1,5 +1,5 @@
 note:
-this project was made with Gemini Hydrogen, so there might be some bugs here and there.
+this project was built together by me with Gemini Hydrogen helping out on the dev side, so there might still be some bugs here and there.
 
 how it work:
 windows music player written in c++20 with directx 11 and imgui ui.
